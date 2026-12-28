@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "net.vibrantblocks.mixin",
+  "compatibilityLevel": "JAVA_${java_dep}",
+  "client": [
+    "BiomeColorsMixin",
+    "BlockColorsMixin",
+    "SpriteContentsAccessor",
+    "TextureAtlasAccessor",
+    "TextureAtlasMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

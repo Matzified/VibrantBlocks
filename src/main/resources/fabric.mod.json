@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "vibrantblocks",
+  "version": "${version}",
+  "name": "VibrantBlocks",
+  "description": "Change saturation and lightness for individual Minecraft blocks from an in-game menu. No shaders or resource pack reloads needed.",
+  "authors": [
+    "Matzified"
+  ],
+  "license": "MIT",
+  "icon": "assets/vibrantblocks/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "net.vibrantblocks.VibrantBlocksMod"
+    ]
+  },
+  "mixins": [
+    "vibrantblocks.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "=${mc_version}",
+    "java": ">=${java_dep}",
+    "fabric-api": "*"
+  }
+}
