@@ -1,80 +1,50 @@
-# Changelog
+# VibrantBlocks Changelog
 
-All 1.0.0 builds share the same features:
-- Press `V` (rebindable) in-game to open the VibrantBlocks menu.
-- Search supported blocks and set per-block saturation (`-100%` to `+100%`) and lightness (`-50%` to `+50%`).
-- Adjusts biome-tinted blocks (grass, leaves, vines, ferns, water) and regular block textures live without reloading resource packs.
-- Toggle individual blocks or the whole mod on/off, reset sliders, or remove entries.
-- Saves settings to `config/vibrantblocks.json`.
+## v1.0.0: Initial Multi-Version Release (`1.21` to `26.4`)
 
-## 1.0.0+26.4
-- Initial release for Minecraft 26.4 (Fabric, Java 25, Fabric API `0.169.4+26.4`).
-- Automatically lists all supported blocks registered in 26.4.
+> **Tune saturation and lightness per block right inside Minecraft.**  
+> No shaders. No resource pack reloads. Client-side only.
 
-## 1.0.0+26.3
-- Initial release for Minecraft 26.3 (Fabric, Java 25, Fabric API `0.170.0+26.3`).
-- Automatically lists all supported blocks registered in 26.3.
+---
 
-## 1.0.0+26.2
-- Initial release for Minecraft 26.2 (Fabric, Java 25, Fabric API `0.161.2+26.2`).
-- Automatically lists all supported blocks registered in 26.2.
+### What's New
+- **In-Game Menu (`V`)**: Rebindable in *Controls > Key Binds* under `VibrantBlocks`.
+- **Per-Block Sliders**: Independent **Saturation** (`-100%` to `+100%`) and **Lightness** (`-50%` to `+50%`) controls for every block you add.
+- **Live Hybrid Engine**
+  - **Biome-tinted blocks** (grass, tall grass, ferns, leaves, vines, water) adjust through Minecraft's tint system.
+  - **Regular block textures** (stone, planks, sand, dirt, ores, wool, terracotta, etc.) update live on the GPU atlas from saved original pixels.
+- **No Unwanted Bleed**: Editing mixed/composite blocks like `grass_block`, `podzol`, or `bookshelf` won't accidentally recolor plain `dirt` or `oak_planks`.
+- **Quick Controls**: Search by block name or ID, filter by `All` / `Tinted` / `Texture`, toggle individual blocks or the whole mod on/off, reset values, or remove blocks anytime.
+- **Persistent Config**: Saved automatically to `config/vibrantblocks.json` and survives `F3+T` reloads.
 
-## 1.0.0+26.1.2
-- Initial release for Minecraft 26.1.2 (Fabric, Java 25, Fabric API `0.155.5+26.1.2`).
-- Automatically lists all supported blocks registered in 26.1.2.
+---
 
-## 1.0.0+26.1.1
-- Initial release for Minecraft 26.1.1 (Fabric, Java 25, Fabric API `0.145.4+26.1.1`).
-- Automatically lists all supported blocks registered in 26.1.1.
+### Supported Builds
 
-## 1.0.0+26.1
-- Initial release for Minecraft 26.1 (Fabric, Java 25, Fabric API `0.145.1+26.1`).
-- Automatically lists all supported blocks registered in 26.1.
+| Build | Minecraft | Java | Tested Fabric API |
+| :--- | :---: | :---: | :--- |
+| `1.0.0+26.4` | `26.4` | 25 | `0.169.4+26.4` |
+| `1.0.0+26.3` | `26.3` | 25 | `0.170.0+26.3` |
+| `1.0.0+26.2` | `26.2` | 25 | `0.161.2+26.2` |
+| `1.0.0+26.1.2` | `26.1.2` | 25 | `0.155.5+26.1.2` |
+| `1.0.0+26.1.1` | `26.1.1` | 25 | `0.145.4+26.1.1` |
+| `1.0.0+26.1` | `26.1` | 25 | `0.145.1+26.1` |
+| `1.0.0+1.21.11` | `1.21.11` | 21 | `0.141.7+1.21.11` |
+| `1.0.0+1.21.10` | `1.21.10` | 21 | `0.138.4+1.21.10` |
+| `1.0.0+1.21.9` | `1.21.9` | 21 | `0.134.1+1.21.9` |
+| `1.0.0+1.21.8` | `1.21.8` | 21 | `0.136.1+1.21.8` |
+| `1.0.0+1.21.7` | `1.21.7` | 21 | `0.129.0+1.21.7` |
+| `1.0.0+1.21.6` | `1.21.6` | 21 | `0.128.2+1.21.6` |
+| `1.0.0+1.21.5` | `1.21.5` | 21 | `0.128.2+1.21.5` |
+| `1.0.0+1.21.4` | `1.21.4` | 21 | `0.119.4+1.21.4` |
+| `1.0.0+1.21.3` | `1.21.3` | 21 | `0.114.1+1.21.3` |
+| `1.0.0+1.21.2` | `1.21.2` | 21 | `0.106.1+1.21.2` |
+| `1.0.0+1.21.1` | `1.21.1` | 21 | `0.116.19+1.21.1` |
+| `1.0.0+1.21` | `1.21` | 21 | `0.102.0+1.21` |
 
-## 1.0.0+1.21.11
-- Initial release for Minecraft 1.21.11 (Fabric, Java 21, Fabric API `0.141.7+1.21.11`).
-- Automatically lists all supported blocks registered in 1.21.11.
+---
 
-## 1.0.0+1.21.10
-- Initial release for Minecraft 1.21.10 (Fabric, Java 21, Fabric API `0.138.4+1.21.10`).
-- Automatically lists all supported blocks registered in 1.21.10.
-
-## 1.0.0+1.21.9
-- Initial release for Minecraft 1.21.9 (Fabric, Java 21, Fabric API `0.134.1+1.21.9`).
-- Automatically lists all supported blocks registered in 1.21.9.
-
-## 1.0.0+1.21.8
-- Initial release for Minecraft 1.21.8 (Fabric, Java 21, Fabric API `0.136.1+1.21.8`).
-- Automatically lists all supported blocks registered in 1.21.8.
-
-## 1.0.0+1.21.7
-- Initial release for Minecraft 1.21.7 (Fabric, Java 21, Fabric API `0.129.0+1.21.7`).
-- Automatically lists all supported blocks registered in 1.21.7.
-
-## 1.0.0+1.21.6
-- Initial release for Minecraft 1.21.6 (Fabric, Java 21, Fabric API `0.128.2+1.21.6`).
-- Automatically lists all supported blocks registered in 1.21.6.
-
-## 1.0.0+1.21.5
-- Initial release for Minecraft 1.21.5 (Fabric, Java 21, Fabric API `0.128.2+1.21.5`).
-- Automatically lists all supported blocks registered in 1.21.5.
-
-## 1.0.0+1.21.4
-- Initial release for Minecraft 1.21.4 (Fabric, Java 21, Fabric API `0.119.4+1.21.4`).
-- Automatically lists all supported blocks registered in 1.21.4.
-
-## 1.0.0+1.21.3
-- Initial release for Minecraft 1.21.3 (Fabric, Java 21, Fabric API `0.114.1+1.21.3`).
-- Automatically lists all supported blocks registered in 1.21.3.
-
-## 1.0.0+1.21.2
-- Initial release for Minecraft 1.21.2 (Fabric, Java 21, Fabric API `0.106.1+1.21.2`).
-- Automatically lists all supported blocks registered in 1.21.2.
-
-## 1.0.0+1.21.1
-- Initial release for Minecraft 1.21.1 (Fabric, Java 21, Fabric API `0.116.19+1.21.1`).
-- Automatically lists all supported blocks registered in 1.21.1.
-
-## 1.0.0+1.21
-- Initial release for Minecraft 1.21 (Fabric, Java 21, Fabric API `0.102.0+1.21`).
-- Automatically lists all supported blocks registered in 1.21.
+### Notes
+- **Client-side only**: works on singleplayer and multiplayer without installing anything on the server.
+- **Requires:** Fabric Loader `>=0.16.0` and Fabric API.
+- **Not included:** Block-entity-rendered blocks (chests, beds, signs, banners, shulker boxes, skulls, decorated pots, bells) are hidden from the picker so every listed block responds.
