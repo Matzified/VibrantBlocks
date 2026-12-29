@@ -62,6 +62,14 @@ public final class VibrantBlocksController {
         return block == Blocks.WATER;
     }
 
+    public static boolean isWaterOrBubbleBlock(Block block) {
+        return block == Blocks.WATER || block == Blocks.BUBBLE_COLUMN;
+    }
+
+    public BlockAdjustment getActiveTintAdjustment(Block block) {
+        return block == null ? null : activeTints.get(block);
+    }
+
     public void init() {
         if (initialized) {
             return;

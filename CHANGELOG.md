@@ -1,5 +1,9 @@
 # VibrantBlocks Changelog
 
+## v1.0.0 (Sodium Tint Fix)
+- Fixed biome tinting (grass, leaves, vines, ferns) not applying when Sodium is installed by hooking Sodium's `ColorProviderRegistry` entries without adding a hard dependency on Sodium.
+- Preserves Sodium smooth biome blending and avoids double-tinting water.
+
 ## v1.0.0: Initial Multi-Version Release (`1.21` to `26.4`)
 
 > **Tune saturation and lightness per block right inside Minecraft.**  
