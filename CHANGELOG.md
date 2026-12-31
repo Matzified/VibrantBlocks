@@ -1,5 +1,11 @@
 # VibrantBlocks Changelog
 
+## v1.0.0 (Combined Range JARs)
+- Added 2 combined Fabric JARs so you only need two uploads on Modrinth instead of 18:
+  - `VibrantBlocks-1.0.0+1.21-1.21.11.jar` (Java 21, covers `1.21` through `1.21.11`)
+  - `VibrantBlocks-1.0.0+26.1-26.4.jar` (Java 25, covers `26.1`, `26.1.1`, `26.1.2`, `26.2`, `26.3`, `26.4`)
+- Each bundle selects and loads only the compiled code and mixins matching the running Minecraft version (plus the Sodium hook when Sodium is installed).
+
 ## v1.0.0 (Sodium Tint Fix)
 - Fixed biome tinting (grass, leaves, vines, ferns) not applying when Sodium is installed by hooking Sodium's `ColorProviderRegistry` entries without adding a hard dependency on Sodium.
 - Preserves Sodium smooth biome blending and avoids double-tinting water.

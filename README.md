@@ -15,3 +15,9 @@ Requires JDK 21 (for 1.21 to 1.21.11) and JDK 25 (for 26.1 to 26.4).
 ```bash
 ./gradlew chiseledTest chiseledBuild
 ```
+
+To pack the 2 combined release JARs (`1.21-1.21.11` and `26.1-26.4`):
+
+```powershell
+powershell -ExecutionPolicy Bypass -File scripts/build-bundles.ps1
+```
